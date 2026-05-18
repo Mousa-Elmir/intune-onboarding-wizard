@@ -249,6 +249,9 @@ namespace OnboardingWizard
 
                 _analysisDone = true;
 
+                StatusText.Text = "Status: Klar";
+                StatusText.Foreground = System.Windows.Media.Brushes.Green;
+
                 // Efter analys: resetta “info loggad” så vi kan logga 1 gång per val
                 _mdmInfoLogged = false;
                 _entraInfoLogged = false;
